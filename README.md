@@ -1,6 +1,6 @@
 # ⚠️ DEPRECATED: This repository has been replaced by `impg project`.
 
-**Please use the [impg](https://github.com/pangenome/impg) repository for future development and updates.** `impg project --gfa G --gaf A -o gafpack [--len-scale] [--weight-queries]` writes the same output (`-o gafpack-column` for `--coverage-column`).
+**Please use the [impg](https://github.com/pangenome/impg) repository for future development and updates.**
 
 ---
 
