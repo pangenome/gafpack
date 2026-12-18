@@ -1,3 +1,9 @@
+# ⚠️ DEPRECATED: This repository has been replaced by `impg project`.
+
+**Please use the [impg](https://github.com/pangenome/impg) repository for future development and updates.**
+
+---
+
 # gafpack
 
 Calculate node coverage from GAF alignments to GFA variation graphs.
